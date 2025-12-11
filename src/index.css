@@ -1,0 +1,8 @@
+/* src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helper for app background */
+html, body, #root { height: 100%; }
+body { @apply bg-gray-50 text-gray-900; }
