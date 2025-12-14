@@ -68,7 +68,7 @@ export default function App() {
       <div className="w-full max-w-xl">
         <header className="mb-6">
           <h1 className="text-3xl font-bold">Todo — React + TypeScript + Tailwind</h1>
-          <p className="text-sm text-gray-500 mt-1">Lightweight, persisted to localStorage</p>
+          {/* <p className="text-sm text-gray-500 mt-1">Lightweight, persisted to localStorage</p> */}
         </header>
 
         <section>
@@ -82,9 +82,9 @@ export default function App() {
           />
         </section>
 
-        <footer className="mt-6 text-xs text-gray-400 text-center">
+        {/* <footer className="mt-6 text-xs text-gray-400 text-center">
           Built with ❤️ — editable & extendable
-        </footer>
+        </footer> */}
       </div>
     </div>
   );

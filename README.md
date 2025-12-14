@@ -1,3 +1,6 @@
+<!-- Project screenshot shown at the top of the README -->
+![Todo App](/TodoApp.png)
+
 # React + TypeScript + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -71,3 +74,28 @@ export default defineConfig([
   },
 ])
 ```
+
+## What this project wants to achieve
+
+This repository is a small, opinionated starter for a TODO application built with React + TypeScript (Vite-friendly). The primary goals are:
+
+- Provide a minimal, easy-to-understand frontend implementation of a TODO app that can be used for learning and quick prototypes.
+- Demonstrate clean React component structure and TypeScript typings (e.g., lightweight components like TodoInput).
+- Be easily extensible to integrate with a backend (MERN stack or any REST/GraphQL API) or local persistence (localStorage).
+
+Key user-facing features to implement or extend:
+- Add new tasks with simple validation (trim empty input).
+- List tasks and support common operations: complete/undo, edit, and delete.
+- Simple filtering (all/active/completed) and task counts.
+- Responsive UI with minimal styling (Tailwind-ready classes are included in components).
+
+Developer-focused goals:
+- Keep components small and focused to make them easy to test and modify.
+- Use TypeScript for safer refactors and clearer component contracts.
+- Provide a clear starting point for integrating authentication, backend syncing, and persistence.
+
+Planned or recommended extensions:
+- Persist tasks to a backend API (MongoDB + Express + Node) or to localStorage for an offline-capable demo.
+- Add task editing and due-dates, with optional reminders/notifications.
+- Add tests (unit for components, integration for flows) and linting/CI rules.
+- Introduce state management (context or lightweight store) if app complexity increases.
